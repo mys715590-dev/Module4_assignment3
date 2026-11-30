@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+python-dotenv
+groq
+faster-whisper
+streamlit
+requests
+edge-tts
+watchdog
